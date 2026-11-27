@@ -14,6 +14,8 @@ cta:
     href: "/#about-vectornet"
   - text: Validate
     href: /validation/about/
+  - text: Publications
+    href: /publications/ 
     class: custom-yellow-button
 toc: true
 mobileToc: false
@@ -44,12 +46,13 @@ The primary outputs of VectorNet have been, and continue to be, the vector distr
 |------------------|-----------------------|------------------------|
 | Mosquitoes       | Alessandra della Torre | Francis Schaffner      |
 | Ticks           | Annapaola Rizzoli       | Kayleigh Hansford      |
-| Sand flies      | Vít Dvořák              | Bulent Alten          |
+| Sand flies      | Vít Dvořák              | Ozge Erisoz Kasap      |
 | Culicoides      | Thomas Balenghien       | Maria Goffredo        |
 | Vector control  | Antonios Michaelakis    | Francis Schaffner      |
 | Epidemiology    | René Bødker             | Veerle Vanlerberghe   |
 | Trials         | Veerle Vanlerberghe     | Wim Van Bortel        |
 | Data analysis   | Kamil Erguler           | Cedric Marsboom       |
+| Capacity Building | Andrei Mihalca        |                       |
 | Systematic literature Review            | Wim Van Bortel          | Francesca Dagostin    |
 | Data management   | Tom Matheussen          | William Wint          |
 | Geographic Information Systems           | William Wint            | Cedric Marsboom       |
